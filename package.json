@@ -1,0 +1,35 @@
+{
+  "name": "space-astronomy-chatbot",
+  "version": "1.0.0",
+  "description": "An interactive chatbot specialized in space and astronomy topics",
+  "main": "frontend/index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chatbot",
+    "space",
+    "astronomy",
+    "ai",
+    "gemini",
+    "javascript"
+  ],
+  "author": "Student Developer",
+  "license": "MIT",
+  "dependencies": {
+    "font-awesome": "^6.4.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": ""
+}

@@ -1,0 +1,104 @@
+{
+  "documents": [
+    {
+      "id": "doc_1",
+      "title": "Introduction to Space",
+      "content": "Space is the vast, mostly empty expanse that exists beyond Earth's atmosphere. It's the physical void or near-vacuum containing planets, stars, galaxies, and other celestial objects. Space begins at the Kármán line, about 62 miles (100 km) above sea level. It's characterized by extremely low pressure and temperature, and is where all cosmic phenomena occur."
+    },
+    {
+      "id": "doc_2",
+      "title": "Planets Overview",
+      "content": "Planets are celestial bodies orbiting stars with sufficient mass to be rounded by gravity and have cleared their orbital path. Our solar system has eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. Each has unique characteristics. For example, Jupiter is the largest while Mercury is closest to the Sun."
+    },
+    {
+      "id": "doc_3",
+      "title": "Stars and Stellar Evolution",
+      "content": "Stars are luminous spheres of plasma held together by gravity. They generate energy through nuclear fusion in their cores, converting hydrogen to helium. Our Sun is a star, and there are billions in our galaxy alone. Stars vary in size, temperature, and lifespan. They go through different stages: formation in nebulae, main sequence, and eventual death as white dwarfs, neutron stars, or black holes."
+    },
+    {
+      "id": "doc_4",
+      "title": "Galaxies and the Universe",
+      "content": "A galaxy is a massive system of stars, stellar remnants, interstellar gas, dust, and dark matter bound together by gravity. Our Milky Way galaxy contains over 100 billion stars. There are billions of galaxies in the observable universe. Galaxies are classified into spirals, ellipticals, and irregulars. The universe is estimated to be 13.8 billion years old and is continuously expanding."
+    },
+    {
+      "id": "doc_5",
+      "title": "Black Holes",
+      "content": "A black hole is a region of spacetime where gravity is so strong that nothing can escape, not even light. They form when massive stars collapse. The supermassive black hole at our galaxy's center has a mass equivalent to 4 million Suns. Black holes have an event horizon, the point of no return, and a singularity at their center where density becomes infinite."
+    },
+    {
+      "id": "doc_6",
+      "title": "The Big Bang Theory",
+      "content": "The Big Bang theory describes how the universe expanded from an initial hot, dense state about 13.8 billion years ago. This led to the formation of atoms, stars, galaxies, and eventually life. Evidence includes cosmic microwave background radiation and the observed expansion of the universe. The theory explains the abundance of light elements and the large-scale structure of the cosmos."
+    },
+    {
+      "id": "doc_7",
+      "title": "Nebulae and Star Formation",
+      "content": "A nebula is a giant cloud of dust and gas in space. Some nebulae are regions where stars are born, while others are remnants of dead stars. They often appear colorful due to different elements and temperatures. The Orion Nebula is a famous stellar nursery. Nebulae play a crucial role in the cosmic recycling of materials."
+    },
+    {
+      "id": "doc_8",
+      "title": "Comets and Asteroids",
+      "content": "Comets are icy bodies that develop glowing tails when they approach the Sun. They originate from the outer regions of our solar system. Famous comets include Halley's Comet and Comet NEOWISE. Asteroids are rocky remnants from the early solar system, primarily found in the asteroid belt between Mars and Jupiter."
+    },
+    {
+      "id": "doc_9",
+      "title": "Astronauts and Space Exploration",
+      "content": "An astronaut is a person trained to travel and work in space. They undergo extensive physical and technical training to operate spacecraft and conduct scientific experiments. The first human in space was Yuri Gagarin in 1961. The Apollo program successfully landed humans on the Moon between 1969 and 1972."
+    },
+    {
+      "id": "doc_10",
+      "title": "The Milky Way Galaxy",
+      "content": "The Milky Way is our home galaxy, a barred spiral galaxy containing 100-400 billion stars including our Sun. It's about 100,000 light-years in diameter and part of the Local Group of galaxies. The name comes from its appearance as a hazy band of light in the night sky. At its center lies a supermassive black hole."
+    },
+    {
+      "id": "doc_11",
+      "title": "The Sun",
+      "content": "The Sun is a star at the center of our solar system, comprising 99.86% of its mass. It's a yellow dwarf star that provides energy for life on Earth through nuclear fusion. The Sun has a surface temperature of about 5,778K and is about 4.6 billion years old. It has several layers including the core, radiative zone, convective zone, photosphere, chromosphere, and corona."
+    },
+    {
+      "id": "doc_12",
+      "title": "The Moon",
+      "content": "The Moon is Earth's only natural satellite, formed about 4.5 billion years ago. It affects Earth's tides and stabilizes our planet's axial tilt. The Moon is about 1/4 Earth's diameter and is gradually moving away from Earth at 3.8 cm per year. Humans first landed on the Moon in 1969 during the Apollo 11 mission."
+    },
+    {
+      "id": "doc_13",
+      "title": "Exoplanets",
+      "content": "Exoplanets are planets that orbit stars outside our solar system. Thousands have been discovered, with many found in the habitable zone where liquid water could exist. The first confirmed exoplanet was discovered in 1992. Methods of detection include the transit method and radial velocity measurements."
+    },
+    {
+      "id": "doc_14",
+      "title": "Dark Matter and Dark Energy",
+      "content": "Dark matter is invisible matter that does not emit or absorb light but exerts gravitational effects. It makes up about 27% of the universe. Dark energy is a mysterious force causing the universe's expansion to accelerate, comprising about 68% of the universe. Ordinary matter makes up only about 5% of the universe."
+    },
+    {
+      "id": "doc_15",
+      "title": "Space Telescopes",
+      "content": "Space telescopes observe the universe from orbit, avoiding atmospheric distortion. The Hubble Space Telescope has been operational since 1990 and has revolutionized our understanding of the cosmos. The James Webb Space Telescope, launched in 2021, observes primarily in infrared wavelengths and can see further back in time than Hubble."
+    },
+    {
+      "id": "doc_16",
+      "title": "Cosmic Distance Measurement",
+      "content": "Astronomers use several methods to measure cosmic distances. Parallax measures nearby stars up to a few hundred light-years away. Standard candles like Cepheid variables and Type Ia supernovae help measure greater distances. Redshift measures the most distant objects, showing how fast they're moving away from us due to cosmic expansion."
+    },
+    {
+      "id": "doc_17",
+      "title": "The Life Cycle of Stars",
+      "content": "Stars begin in nebulae as clouds of gas and dust. Gravity causes these clouds to collapse and form protostars. When nuclear fusion begins, a star is born. Small stars like our Sun become red giants then white dwarfs. Massive stars become red supergiants, then explode as supernovae, leaving behind neutron stars or black holes."
+    },
+    {
+      "id": "doc_18",
+      "title": "Gravitational Waves",
+      "content": "Gravitational waves are ripples in spacetime caused by massive accelerating objects, such as merging black holes or neutron stars. Predicted by Einstein's theory of general relativity, they were first directly detected in 2015 by LIGO. These waves provide a new way to observe the universe and study extreme cosmic events."
+    },
+    {
+      "id": "doc_19",
+      "title": "The Search for Extraterrestrial Life",
+      "content": "Astrobiology is the study of life in the universe. Scientists search for biosignatures in exoplanet atmospheres and study extreme environments on Earth to understand where life might exist elsewhere. The Drake equation estimates the number of communicating civilizations in our galaxy. SETI searches for signals from intelligent life."
+    },
+    {
+      "id": "doc_20",
+      "title": "Cosmic Microwave Background Radiation",
+      "content": "The cosmic microwave background (CMB) is the afterglow of the Big Bang, dating from about 380,000 years after the universe began. It's a nearly uniform radiation filling all space with a temperature of about 2.7 Kelvin. Tiny fluctuations in the CMB provide clues about the early universe's structure and composition."
+    }
+  ]
+}
